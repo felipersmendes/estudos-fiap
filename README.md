@@ -5,7 +5,7 @@ Repositório com exercícios e práticas do curso de Análise e Desenvolvimento 
 Conteúdo:
 Lógica de programação em Python.
 
-Exercício: verificação de BPM por idade.
+Exercícios: 
 
 Uso de if, elif, else e entrada de dados.
 
